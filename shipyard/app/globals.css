@@ -47,3 +47,26 @@ a {
     color-scheme: dark;
   }
 }
+/* ---- Loading / error states ---- */
+.status {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.status-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.1rem;
+  font-size: 1rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.status-btn:hover {
+  background: rgba(128, 128, 128, 0.15);
+}
